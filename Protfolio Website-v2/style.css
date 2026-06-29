@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+    --primary: #2563eb;
+    --secondary: #60a5fa;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --font: 'Poppins', 'Baloo Bhai 2';
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font);
+    text-decoration: none;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--text);
+    scroll-behavior:smooth;
+}
+
+/* navigation main */
+.start {
+    display: flex;
+    align-items: center;
+    background-color: #0f172a;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+}
+
+/* navigation image */
+
+nav img {
+    width: 78px;
+    height: 67px;
+    object-fit: contain;
+}
+
+/* navigation list */
+
+.startlist {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    padding-right: 35px;
+}
+
+/* navigation links */
+a:visited {
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.startlist a:link,
+.startlist a:visited{
+    color:white;
+}
+/* hero section CSS */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 50px 80px;
+    width: 100%;
+    min-height: 550px;
+}
+
+
+.content {
+    width: 550px;
+}
+
+.content .first {
+    font-size: 22px;
+}
+
+.content h2 {
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.content .second {
+    font-size: 30px;
+}
+
+.content .third {
+    font-size: 18px;
+}
+
+.button1,
+.button2,
+.project_button,
+.information_button{
+cursor:pointer;
+}
+
+.button {
+    margin-top: 30px;
+    display: inline-block;
+    gap: 20px;
+}
+
+.button1 {
+    background-color: Blue;
+    color: White;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    Padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 12px;
+    Border: None;
+    font-weight: Bold;
+}
+
+.button1:hover {
+    background-color: darkblue
+}
+
+.button2 {
+    background-color: transparent;
+    color: blue;
+    border: 2px solid blue;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.button2:link,
+.button2:visited{
+    color: blue;
+}
+
+.button2:hover {
+    background-color: blue;
+    color: white;
+}
+
+.content .img {
+    width: 450px;
+    height: auto;
+}
+
+.img img {
+    width: 400px;
+    height: auto;
+}
+
+/* About section CSS */
+
+.about {
+    width: 100%;
+    min-height: 600px;
+    background-color: white;
+    color: #1e293b;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.about_heading {
+    font-size: 30px;
+    text-align: center;
+    text-decoration: underline dashed;
+    font-weight: bold;
+}
+
+.about_container {
+
+    background-color: #f8fafc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 80px 0px;
+}
+
+.card {
+    width: 320px;
+    height: auto;
+    padding: 30px;
+    border: 2px solid black;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 22px;
+    line-height: 70px;
+}
+
+.para {
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* skill section CSS */
+
+.skills {
+    width: 100%;
+    margin-top: 120px;
+    height: auto;
+    background-color: white;
+    border-radius: 20px;
+    color: #1e293b;
+    font-size: 48px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 80px 0 100px;
+}
+
+.skills_heading {
+    font-size: 48px;
+    text-align: center;
+    text-decoration: underline #2563eb;
+    font-weight: 700;
+    box-sizing: border-box;
+}
+
+.skills_paragraph {
+    color: #4f5a69;
+    font-size: 18px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.skills_card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card1 {
+    width: 220px;
+    height: 120px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    align-content: center;
+}
+
+.card1 p {
+    font-size: small;
+}
+
+.card1:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+.card2 {
+    width: 220px;
+    height: 120px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+
+.card2 p {
+    font-size: small;
+}
+
+.card2:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.card3 {
+    width: 220px;
+    height: 120px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+
+.card3 p {
+    font-size: small;
+}
+
+.card3:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.card4 {
+    width: 220px;
+    height: 120px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+
+.card4 p {
+    font-size: small;
+}
+
+.card4:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Projects Section CSS */
+
+.projects {
+    width: 100%;
+    margin-bottom: 120px;
+    height: auto;
+    text-align: center;
+    font-size: large;
+
+    background-color: white;
+    color: #1e293b;
+    padding: 80px 0 100px;
+}
+
+.project_heading {
+    font-size: 43px;
+    text-decoration: underline;
+}
+
+.project_cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: none;
+    transition: 0.3s;
+}
+
+.box1 {
+    width: 300px;
+    height: 360px;
+    line-height: 40px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding-top: 15px;
+    transition: 0.3s;
+}
+
+.box1 img {
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project_button {
+    padding: 12px 24px;
+    background-color: transparent;
+    color: Blue;
+    border: 2px solid blue;
+    border-radius: 35px;
+    font-weight: bold;
+}
+
+.project_button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.project_button:link,
+.project_button:visited{
+    color: blue;
+}
+
+.box1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.box2 {
+    width: 300px;
+    height: 360px;
+    line-height: 40px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding-top: 15px;
+    transition: 0.3s;
+}
+
+.box2 img {
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project_button {
+    padding: 12px 24px;
+    background-color: transparent;
+    color: Blue;
+    border: 2px solid blue;
+    border-radius: 35px;
+    font-weight: bold;
+}
+
+.project_button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.project_button:link,
+.project_button:visited{
+    color: blue;
+}
+
+.box2:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.box3 {
+    width: 300px;
+    height: 360px;
+    line-height: 40px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding-top: 15px;
+    transition: 0.3s;
+}
+
+.box3 img {
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project_button {
+    padding: 12px 24px;
+    background-color: transparent;
+    color: Blue;
+    border: 2px solid blue;
+    border-radius: 35px;
+    font-weight: bold;
+}
+
+.project_button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.project_button:link,
+.project_button:visited{
+    color: blue;
+}
+
+.box3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Contect Section CSS */
+
+.contect {
+    background: #f8fafc;
+    padding: 100px 0;
+}
+
+.contect_heading {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0f172a;
+    text-align: center;
+}
+
+.contect_paragraph {
+    font-size: 20px;
+    color: #475569;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 60px;
+}
+
+.about_content {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.information {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.information div {
+    margin-bottom: 25px;
+}
+
+.user_information {
+    width: 450px;
+    padding: 35px;
+    border-radius: 20px;
+    background: #f8f9fa;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.user_information input,textarea {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border: 2px solid #dbeafe;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+.user_information input,textarea:hover {
+
+    textarea:focus {
+    border: #2563eb;
+    }
+}
+
+.information_button {
+    padding: 14px 30px;
+    border: 2px solid #2563eb;
+    border-radius: 50px;
+    background: transparent;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.information_button:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* footer section CSS */
+
+footer{
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
